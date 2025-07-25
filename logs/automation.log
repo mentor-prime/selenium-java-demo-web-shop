@@ -1,0 +1,1021 @@
+2025-07-23 22:24:17.644 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-23 22:24:22.586 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-23 22:28:13.383 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-23 22:28:17.007 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-23 22:28:17.153 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-23 22:28:17.239 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-23 22:28:21.791 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-23 22:28:23.566 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-23 22:28:23.566 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-23 22:28:23.877 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-23 22:28:23.877 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-23 22:28:43.330 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-23 22:28:47.259 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-23 22:28:47.391 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-23 22:28:47.481 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-23 22:28:52.081 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-23 22:28:54.130 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-23 22:28:54.130 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-23 22:28:54.457 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-23 22:28:54.457 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-23 22:29:39.578 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-23 22:29:42.797 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-23 22:30:02.621 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-23 22:30:06.484 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-23 22:30:52.881 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-23 22:30:56.582 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-23 22:30:56.727 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-23 22:30:56.815 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-23 22:31:01.095 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-23 22:31:01.143 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-23 22:31:01.147 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-23 22:31:01.558 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-23 22:31:01.558 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-23 22:31:01.558 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-23 22:31:01.567 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-23 22:31:03.859 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-23 22:31:07.262 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-23 22:31:07.785 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-23 22:31:07.785 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-23 22:31:08.040 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-23 22:31:08.040 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-23 22:31:08.042 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-23 22:31:08.042 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-23 22:31:09.851 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-23 22:31:13.724 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-23 22:31:14.225 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-23 22:31:14.225 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-23 22:31:14.650 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-23 22:31:14.650 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-23 22:31:14.652 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-23 22:31:14.652 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-23 22:31:16.945 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-23 22:31:18.133 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-23 22:31:18.145 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-23 22:31:18.145 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-23 22:31:18.572 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-23 22:31:18.572 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-23 22:31:18.575 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-23 22:31:18.575 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-23 22:31:36.624 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-23 22:31:40.952 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-23 22:31:41.154 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-23 22:31:41.250 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-23 22:31:45.115 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-23 22:31:47.640 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-23 22:31:47.641 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-23 22:31:48.317 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-23 22:31:48.317 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-23 22:31:48.323 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-23 22:31:48.323 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-23 22:31:50.765 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-23 22:31:54.860 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-23 22:31:55.416 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-23 22:31:55.417 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-23 22:31:55.924 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-23 22:31:55.925 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-23 22:31:55.928 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-23 22:31:55.928 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-23 22:31:57.966 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-23 22:32:02.040 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-23 22:32:02.619 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-23 22:32:02.619 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-23 22:32:03.474 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-23 22:32:03.474 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-23 22:32:03.478 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-23 22:32:03.479 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-23 22:32:06.200 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-23 22:32:09.715 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-23 22:32:10.363 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-23 22:32:10.364 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-23 22:32:10.780 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-23 22:32:10.780 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-23 22:32:10.780 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-23 22:32:10.780 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-23 22:32:12.814 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-23 22:32:16.815 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-23 22:32:17.513 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-23 22:32:17.513 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-23 22:32:17.849 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-23 22:32:17.849 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-23 22:32:42.106 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-23 22:32:45.897 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-23 22:32:46.048 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-23 22:32:46.145 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-23 22:32:50.679 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-23 22:32:52.032 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-23 22:32:52.032 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-23 22:32:52.316 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-23 22:32:52.316 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-23 22:33:01.031 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-23 22:33:05.090 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-23 22:33:05.239 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-23 22:33:05.333 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-23 22:33:09.551 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-23 22:33:10.989 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-23 22:33:10.997 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-23 22:33:11.342 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-23 22:33:11.342 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-23 22:33:49.439 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-23 22:33:53.732 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-23 22:33:53.959 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-23 22:33:54.047 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-23 22:33:57.502 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-23 22:33:59.871 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-23 22:33:59.871 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-23 22:34:01.620 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-23 22:34:01.622 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-23 22:34:02.748 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-23 22:34:10.419 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-23 22:34:10.588 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-23 22:34:10.708 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-23 22:34:14.672 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-23 22:34:16.037 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-23 22:34:16.037 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-23 22:34:16.328 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-23 22:34:16.328 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-23 22:35:20.267 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-23 22:35:24.042 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-23 22:40:48.720 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-23 22:40:52.815 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-23 22:40:52.966 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-23 22:41:51.657 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-23 22:41:54.194 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-23 22:41:54.322 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-23 22:42:54.502 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-23 22:42:58.403 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-23 22:42:58.529 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-23 22:43:32.230 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-23 22:43:36.062 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-23 22:43:36.216 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-23 22:43:36.312 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-23 22:43:41.502 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-23 22:43:42.354 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-23 22:43:42.354 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-23 22:43:42.783 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-23 22:43:42.783 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-23 22:44:38.087 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-23 22:44:42.125 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-23 22:44:42.321 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-23 22:48:17.189 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-23 22:48:22.537 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-23 22:48:22.746 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-23 22:48:22.880 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-23 22:48:27.948 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-23 22:48:28.553 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-23 22:48:28.554 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-23 22:48:29.125 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-23 22:48:29.127 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-23 22:50:14.563 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-23 22:50:18.837 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-23 22:50:18.962 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-23 22:50:19.083 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-23 22:50:23.281 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-23 22:50:24.020 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-23 22:50:24.020 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-23 22:50:24.345 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-23 22:50:24.345 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-23 22:53:12.570 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-23 22:53:17.324 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-23 22:53:17.457 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-23 22:53:17.551 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-23 22:53:21.868 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-23 22:53:24.326 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-23 22:53:24.326 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-23 22:53:24.809 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-23 22:53:24.810 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-23 22:54:38.047 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-23 22:54:41.756 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-23 22:54:41.905 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-23 22:54:41.996 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-23 22:54:45.967 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-23 22:54:47.283 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-23 22:54:47.283 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-23 22:54:47.732 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-23 22:54:47.734 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-23 22:56:04.644 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-23 22:56:09.379 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-23 22:56:09.543 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-23 22:56:09.632 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-23 22:56:13.958 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-23 22:56:15.485 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-23 22:56:15.485 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-23 22:56:15.803 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-23 22:56:15.803 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-24 19:08:50.239 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 19:08:56.376 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 19:08:56.531 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 19:09:00.686 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 19:09:01.207 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 19:09:01.267 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 19:09:01.267 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 19:09:01.704 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-24 19:09:01.704 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-24 19:21:46.565 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 19:21:50.185 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 19:21:50.320 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 19:21:50.402 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 19:21:55.063 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 19:22:06.856 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 19:22:06.857 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 19:22:07.213 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-24 19:22:07.213 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-24 19:22:47.148 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 19:22:49.522 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 19:22:49.648 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 19:22:49.760 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 19:22:53.249 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 19:22:55.846 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 19:22:55.846 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 19:22:56.129 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-24 19:22:56.130 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-24 19:23:07.305 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 19:23:10.790 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 19:23:10.932 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 19:23:11.019 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 19:23:18.615 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 19:23:19.473 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 19:23:19.473 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 19:23:19.706 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-24 19:23:19.707 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-24 19:23:23.758 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 19:23:29.173 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 19:23:29.356 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 19:23:29.477 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 19:23:30.522 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 19:23:33.300 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 19:23:35.078 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 19:23:35.252 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 19:23:35.392 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 19:23:36.071 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 19:23:36.071 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 19:23:36.612 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-24 19:23:36.613 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-24 19:23:39.153 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 19:23:40.356 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 19:23:40.357 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 19:23:40.714 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-24 19:23:40.714 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-24 19:23:57.471 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 19:24:00.996 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 19:24:01.143 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 19:24:01.242 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 19:24:05.521 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 19:24:06.319 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 19:24:06.319 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 19:24:06.586 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-24 19:24:06.586 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-24 19:24:12.151 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 19:24:15.487 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 19:24:15.620 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 19:24:15.696 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 19:24:20.517 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 19:24:22.137 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 19:24:22.137 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 19:24:22.402 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-24 19:24:22.403 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-24 19:25:20.615 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 19:25:20.655 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 19:25:20.658 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 19:25:22.915 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 19:25:24.210 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 19:25:29.502 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 19:25:29.502 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 19:25:29.805 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-24 19:25:29.805 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-24 19:25:55.068 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 19:25:55.149 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 19:25:55.153 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 19:25:59.438 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 19:25:59.593 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 19:25:59.761 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 19:25:59.767 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 19:26:03.497 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 19:26:06.074 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 19:26:07.789 [main] INFO  Project_Drivers.DriverManager - Clicking on Logout link.
+2025-07-24 19:26:08.247 [main] INFO  Project_Utils.CommonActions - Clicked on element located by: By.className: ico-logout
+2025-07-24 19:26:08.299 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 19:26:08.300 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 19:26:08.767 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 19:26:08.925 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 19:26:08.934 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 19:26:09.440 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-24 19:26:09.441 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-24 19:26:10.534 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 19:26:15.004 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 19:26:15.271 [main] INFO  Project_Utils.CommonActions - Clicked on element located by: By.className: ico-cart
+2025-07-24 19:26:15.397 [main] INFO  Project_Utils.CommonActions - Retrieved text '(4)' from element located by: By.className: cart-qty
+2025-07-24 19:26:15.409 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 19:26:15.409 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 19:26:16.554 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-24 19:26:16.555 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-24 19:26:18.893 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 19:26:19.065 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 19:26:19.172 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 19:26:19.176 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 19:26:23.519 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 19:26:27.952 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 19:26:32.321 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 19:26:32.322 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 19:26:32.882 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-24 19:26:32.882 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-24 19:26:47.028 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 19:26:47.029 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 19:26:47.466 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-24 19:26:47.466 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-24 19:46:46.217 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 19:46:49.946 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 19:46:50.176 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 19:46:50.270 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 19:46:53.972 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 19:47:07.069 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 19:47:07.070 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 19:47:07.367 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-24 19:47:07.367 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-24 19:48:04.954 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 19:48:08.643 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 19:48:08.820 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 19:48:08.932 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 19:48:13.349 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 19:48:26.270 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 19:48:26.270 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 19:48:26.655 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-24 19:48:26.655 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-24 19:49:05.331 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 19:49:07.526 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 19:49:07.647 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 19:49:07.726 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 19:49:12.994 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 19:49:25.929 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 19:49:25.929 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 19:49:26.242 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-24 19:49:26.242 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-24 19:50:51.434 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 19:50:54.073 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 19:50:54.221 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 19:50:54.304 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 19:50:58.996 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 19:51:11.823 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 19:51:11.823 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 19:51:12.268 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-24 19:51:12.268 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-24 19:53:28.167 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 19:53:30.195 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 19:53:30.268 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 19:53:30.316 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 19:53:35.146 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 19:53:47.844 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 19:53:47.846 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 19:53:48.147 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-24 19:53:48.147 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-24 19:54:53.910 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 19:54:55.975 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 19:54:56.080 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 19:54:56.149 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 19:55:00.119 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 19:55:13.548 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 19:55:13.548 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 19:55:13.882 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-24 19:55:13.882 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-24 19:57:48.980 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 19:57:51.166 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 19:57:51.245 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 19:57:51.296 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 19:57:55.508 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 19:58:07.832 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 19:58:07.832 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 19:58:08.271 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-24 19:58:08.271 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-24 20:01:58.315 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 20:02:00.710 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 20:02:00.873 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 20:02:00.964 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 20:02:05.076 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 20:02:21.189 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 20:02:21.189 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 20:02:21.494 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-24 20:02:21.494 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-24 20:06:27.823 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 20:06:29.863 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 20:06:29.952 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 20:06:29.999 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 20:06:34.577 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 20:06:50.903 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 20:06:50.903 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 20:06:51.235 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-24 20:06:51.235 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-24 20:08:37.342 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 20:08:39.707 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 20:08:39.806 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 20:08:39.868 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 20:08:44.316 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 20:08:57.300 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 20:08:57.301 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 20:08:57.617 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-24 20:08:57.617 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-24 20:09:26.009 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 20:09:29.360 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 20:09:29.547 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 20:09:29.657 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 20:09:34.907 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 20:09:50.924 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 20:09:50.924 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 20:09:51.238 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-24 20:09:51.238 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-24 20:10:30.029 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 20:10:32.106 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 20:10:32.209 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 20:10:32.257 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 20:10:36.499 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 20:10:52.122 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 20:10:52.123 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 20:10:52.445 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-24 20:10:52.446 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-24 20:12:06.358 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 20:12:09.002 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 20:12:09.131 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 20:12:09.200 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 20:12:14.733 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 20:12:30.758 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 20:12:30.758 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 20:12:31.100 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-24 20:12:31.100 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-24 20:12:51.723 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 20:12:55.066 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 20:12:55.220 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 20:12:55.336 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 20:12:58.971 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 20:13:06.276 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 20:13:06.276 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 20:13:08.228 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-24 20:13:08.228 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-24 20:14:02.030 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 20:14:04.122 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 20:14:04.207 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 20:14:04.259 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 20:14:09.206 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 20:14:26.686 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 20:14:26.687 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 20:14:27.009 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-24 20:14:27.009 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-24 20:15:50.587 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 20:15:52.613 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 20:15:52.695 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 20:15:52.737 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 20:15:57.633 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 20:16:15.579 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 20:16:15.579 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 20:16:15.861 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-24 20:16:15.861 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-24 20:17:07.486 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 20:17:09.687 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 20:17:09.784 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 20:17:09.838 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 20:17:13.805 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 20:17:36.603 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 20:17:36.603 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 20:17:36.940 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-24 20:17:36.940 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-24 20:59:08.755 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 20:59:13.493 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 20:59:13.709 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 20:59:13.821 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 20:59:18.404 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 20:59:31.582 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 20:59:31.582 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 20:59:32.050 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-24 20:59:32.050 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-24 21:00:49.382 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 21:00:53.597 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 21:00:53.872 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 21:00:53.976 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 21:00:58.646 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 21:01:22.485 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 21:01:22.486 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 21:01:22.938 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-24 21:01:22.938 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-24 21:07:28.097 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 21:07:32.233 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 21:07:32.504 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 21:07:32.599 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 21:07:38.249 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 21:07:51.009 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 21:07:51.009 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 21:07:51.454 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-24 21:07:51.454 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-24 21:10:33.286 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 21:10:39.129 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 21:10:39.459 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 21:10:39.555 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 21:10:44.310 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 21:10:57.647 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 21:10:57.648 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 21:10:58.100 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-24 21:10:58.100 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-24 21:20:36.212 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 21:20:38.557 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 21:20:38.638 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 21:20:38.688 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 21:20:42.638 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 21:21:01.342 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 21:21:01.342 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 21:21:01.651 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-24 21:21:01.652 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-24 21:22:11.174 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 21:22:13.196 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 21:22:13.284 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 21:22:13.345 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 21:22:17.483 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 21:22:26.794 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 21:22:26.795 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 21:22:27.605 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-24 21:22:27.605 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-24 21:24:30.990 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 21:24:33.040 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 21:24:33.128 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 21:24:33.178 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 21:24:37.677 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 21:24:56.291 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 21:24:56.291 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 21:24:56.680 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-24 21:24:56.680 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-24 21:25:51.236 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 21:25:53.281 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 21:25:53.356 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 21:25:53.398 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 21:25:57.370 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 21:26:06.614 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 21:26:06.614 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 21:26:07.014 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-24 21:26:07.014 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-24 21:28:13.982 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 21:28:17.665 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 21:28:17.803 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 21:28:17.877 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 21:28:21.909 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 21:28:30.283 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 21:28:30.283 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 21:28:30.583 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-24 21:28:30.583 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-24 21:30:07.498 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 21:30:09.800 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 21:30:09.896 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 21:30:09.947 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 21:30:14.549 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 21:32:00.137 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 21:32:00.139 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 21:33:19.946 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 21:33:22.091 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 21:33:22.224 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 21:33:22.290 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 21:33:26.664 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 21:33:35.432 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 21:33:35.432 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 21:33:35.815 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-24 21:33:35.815 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-24 21:34:13.793 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 21:34:16.668 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 21:34:16.802 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 21:34:16.874 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 21:34:20.840 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 21:34:29.418 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 21:34:29.418 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 21:34:29.799 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-24 21:34:29.800 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-24 21:34:51.921 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 21:34:54.424 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 21:34:54.574 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 21:34:54.654 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 21:34:58.861 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 21:35:07.509 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 21:35:07.509 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 21:35:07.877 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-24 21:35:07.878 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-24 21:36:08.456 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 21:36:10.551 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 21:36:10.638 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 21:36:10.678 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 21:36:19.572 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 21:36:30.157 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 21:36:30.158 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 21:36:30.448 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-24 21:36:30.448 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-24 21:37:31.777 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 21:37:33.847 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 21:37:33.917 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 21:37:33.968 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 21:37:38.715 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 21:37:51.307 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 21:37:51.308 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 21:37:51.617 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-24 21:37:51.617 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-24 21:38:25.769 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 21:38:27.829 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 21:38:27.924 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 21:38:27.972 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 21:38:31.733 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 21:38:44.187 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 21:38:44.187 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 21:38:44.504 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-24 21:38:44.504 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-24 21:40:38.053 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 21:40:40.163 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 21:40:40.250 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 21:40:40.298 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 21:40:44.284 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 21:40:53.936 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 21:40:53.936 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 21:40:54.286 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-24 21:40:54.286 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-24 21:41:46.870 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 21:41:49.001 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 21:41:49.115 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 21:41:49.173 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 21:41:53.680 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 21:42:05.747 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 21:42:05.748 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 21:42:06.067 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-24 21:42:06.067 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-24 21:43:05.213 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 21:43:07.850 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 21:43:08.009 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 21:43:08.083 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 21:43:12.292 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 21:43:29.540 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 21:43:29.540 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 21:43:29.840 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-24 21:43:29.840 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-24 21:43:57.010 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 21:43:59.037 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 21:43:59.142 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 21:43:59.200 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 21:44:02.831 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 21:44:14.189 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 21:44:14.195 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 21:44:14.511 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-24 21:44:14.511 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-24 21:45:17.171 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 21:45:19.278 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 21:45:19.379 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 21:45:19.437 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 21:45:23.617 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 21:45:31.261 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 21:45:31.269 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 21:45:31.763 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-24 21:45:31.763 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-24 21:45:51.641 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 21:45:55.819 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 21:45:56.003 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 21:45:56.099 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 21:46:00.472 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 21:49:58.386 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 21:49:58.386 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 21:50:39.138 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 21:50:41.620 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 21:50:41.822 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 21:50:41.918 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 21:50:45.684 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 21:51:03.350 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 21:51:03.350 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 21:51:03.662 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-24 21:51:03.662 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-24 21:51:34.120 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 21:51:37.909 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 21:51:38.080 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 21:51:38.172 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 21:51:41.992 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 21:51:59.249 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 21:51:59.249 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 21:51:59.551 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-24 21:51:59.552 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-24 21:53:23.412 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 21:53:26.189 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 21:53:26.370 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 21:53:26.445 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 21:53:28.112 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 21:53:38.678 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 21:53:38.678 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 21:53:39.075 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-24 21:53:39.075 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-24 21:54:13.588 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 21:54:17.376 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 21:54:17.552 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 21:54:17.637 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 21:54:21.625 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 21:54:30.491 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 21:54:30.491 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 21:54:30.981 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-24 21:54:30.981 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-24 22:11:47.520 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 22:11:50.980 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 22:11:51.162 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 22:11:51.252 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 22:11:55.770 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 22:12:08.072 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 22:12:08.072 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 22:12:08.378 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-24 22:12:08.378 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-24 22:12:41.050 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 22:12:43.112 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 22:12:43.198 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 22:12:43.254 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 22:12:48.259 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 22:13:06.482 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 22:13:06.482 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 22:13:06.785 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-24 22:13:06.785 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-24 22:14:29.623 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 22:14:31.643 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 22:14:31.737 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 22:14:31.788 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 22:14:36.008 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 22:14:54.227 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 22:14:54.227 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 22:14:54.557 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-24 22:14:54.557 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-24 22:16:23.549 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 22:16:25.612 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 22:16:25.699 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 22:16:25.738 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 22:16:30.582 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 22:16:39.302 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 22:16:39.302 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 22:16:39.733 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-24 22:16:39.733 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-24 22:20:42.199 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 22:20:44.352 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 22:20:44.453 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 22:20:44.498 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 22:20:48.734 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 22:21:07.039 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 22:21:07.040 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 22:21:07.391 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-24 22:21:07.395 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-24 22:21:45.499 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 22:21:47.618 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 22:21:47.749 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 22:21:47.815 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 22:21:52.252 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 22:22:01.876 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 22:22:01.877 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 22:22:02.365 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-24 22:22:02.365 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-24 22:25:48.466 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 22:25:50.623 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 22:25:50.740 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 22:25:50.810 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 22:25:56.447 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 22:26:14.748 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 22:26:14.748 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 22:26:15.094 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-24 22:26:15.094 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-24 22:27:17.096 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 22:27:19.101 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 22:27:19.190 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 22:27:19.229 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 22:27:23.129 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 22:27:41.769 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 22:27:41.769 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 22:27:42.098 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-24 22:27:42.098 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-24 22:28:19.695 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 22:28:21.936 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 22:28:22.043 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 22:28:22.134 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 22:28:27.176 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 22:28:45.409 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 22:28:45.409 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 22:28:45.771 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-24 22:28:45.771 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-24 22:30:01.058 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 22:30:03.132 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 22:30:03.235 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 22:30:03.304 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 22:30:07.506 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 22:30:17.669 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 22:30:17.670 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 22:30:18.138 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-24 22:30:18.138 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-24 22:32:18.816 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 22:32:20.858 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 22:32:20.937 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 22:32:20.988 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 22:32:25.276 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 22:32:43.447 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 22:32:43.451 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 22:32:43.781 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-24 22:32:43.781 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-24 22:33:01.681 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 22:33:03.729 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 22:33:03.820 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 22:33:03.869 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 22:33:08.204 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 22:33:26.455 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 22:33:26.455 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 22:33:26.821 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-24 22:33:26.821 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-24 22:34:05.148 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 22:34:07.488 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 22:34:07.656 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 22:34:07.761 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 22:34:11.855 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 22:34:28.606 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 22:34:28.606 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 22:34:29.039 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-24 22:34:29.039 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-24 22:34:54.674 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 22:34:57.893 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 22:34:58.053 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 22:34:58.137 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 22:35:02.340 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 22:35:20.687 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 22:35:20.687 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 22:35:20.987 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-24 22:35:20.987 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-24 22:35:36.892 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-24 22:35:39.667 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-24 22:35:39.814 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-24 22:35:39.891 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-24 22:35:44.338 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-24 22:36:00.613 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-24 22:36:00.613 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-24 22:36:00.955 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-24 22:36:00.955 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
