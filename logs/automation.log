@@ -1019,3 +1019,373 @@
 2025-07-24 22:36:00.613 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
 2025-07-24 22:36:00.955 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
 2025-07-24 22:36:00.955 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-28 21:01:57.403 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-28 21:02:03.465 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-28 21:02:03.635 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-28 21:02:03.736 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-28 21:02:09.623 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-28 21:02:18.392 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-28 21:02:18.392 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-28 21:02:20.403 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-28 21:02:20.403 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-28 21:02:20.403 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-28 21:02:20.403 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-28 21:02:21.771 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-28 21:02:27.436 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-28 21:02:48.004 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-28 21:02:51.599 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-28 21:02:51.738 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-28 21:02:51.818 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-28 21:03:04.041 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-28 21:03:12.284 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-28 21:03:12.284 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-28 21:03:14.212 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-28 21:03:14.212 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-28 21:03:50.803 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-28 21:03:54.452 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-28 21:03:54.655 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-28 21:03:54.772 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-28 21:04:02.680 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-28 21:04:11.517 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-28 21:04:11.522 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-28 21:04:12.215 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-28 21:04:12.216 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-28 21:04:28.266 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-28 21:04:33.138 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-28 21:04:33.383 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-28 21:04:33.481 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-28 21:04:49.756 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-28 21:04:59.133 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-28 21:04:59.133 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-28 21:04:59.559 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-28 21:04:59.559 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-28 21:05:43.490 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-28 21:05:45.840 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-28 21:05:45.914 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-28 21:05:45.963 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-28 21:06:04.886 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-28 21:06:14.285 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-28 21:06:14.285 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-28 21:06:14.594 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-28 21:06:14.595 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-28 21:37:48.980 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-28 21:37:51.120 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-28 21:37:51.223 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-28 21:37:51.280 [main] INFO  Project_Base.BaseTest - Setting up test environment...
+2025-07-28 21:38:00.733 [main] INFO  Project_Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-07-28 21:38:10.690 [main] INFO  Project_Base.BaseTest - Tearing down test environment...
+2025-07-28 21:38:10.690 [main] INFO  Project_Drivers.DriverManager - Quitting WebDriver instance.
+2025-07-28 21:38:11.227 [main] INFO  Project_Drivers.DriverManager - WebDriver instance quit successfully.
+2025-07-28 21:38:11.227 [main] INFO  Project_Base.BaseTest - Test environment torn down successfully.
+2025-07-28 22:28:47.814 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-28 22:28:52.307 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-28 22:28:52.429 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-28 23:01:14.358 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-28 23:01:17.784 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-28 23:01:17.899 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-28 23:04:07.796 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-28 23:04:12.032 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-28 23:04:12.137 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-28 23:11:08.195 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-28 23:11:10.920 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-28 23:11:11.040 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-28 23:12:47.851 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-28 23:12:50.057 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-28 23:12:50.125 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-28 23:14:53.098 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-28 23:14:56.199 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-28 23:14:56.327 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-28 23:16:23.082 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-28 23:16:25.555 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-28 23:16:25.662 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-28 23:17:32.671 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-28 23:17:34.781 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-28 23:17:34.853 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-28 23:19:16.637 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-28 23:19:19.756 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-28 23:19:19.873 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-28 23:20:11.468 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-28 23:20:15.670 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-28 23:20:15.843 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-28 23:21:10.366 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-28 23:21:18.418 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-28 23:21:18.646 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-28 23:22:41.818 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-28 23:22:44.529 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-28 23:22:44.641 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-28 23:24:04.053 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-28 23:24:06.896 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-28 23:24:07.012 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-28 23:24:58.930 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-28 23:25:03.130 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-28 23:25:03.288 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-28 23:26:05.835 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-28 23:26:09.344 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-28 23:26:09.452 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-28 23:26:58.184 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-28 23:27:03.335 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-28 23:27:03.466 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-28 23:27:59.846 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-28 23:28:04.119 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-28 23:28:04.233 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-28 23:28:54.705 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-28 23:28:59.135 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-28 23:28:59.271 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-28 23:30:00.429 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-28 23:30:04.629 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-28 23:30:04.738 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-28 23:30:44.965 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-28 23:30:48.498 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-28 23:30:48.633 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-28 23:31:24.365 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-28 23:31:27.587 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-28 23:31:27.696 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-28 23:33:12.256 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-28 23:33:15.677 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-28 23:33:15.795 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-28 23:34:00.457 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-28 23:34:02.684 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-28 23:34:02.745 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-28 23:34:35.616 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-28 23:34:38.418 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-28 23:34:38.541 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-28 23:36:45.089 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-28 23:36:47.151 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-28 23:36:47.231 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-28 23:37:39.695 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-28 23:37:41.999 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-28 23:37:42.064 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-29 19:08:32.850 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-29 19:08:37.610 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-29 19:08:37.741 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-29 19:11:18.661 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-29 19:11:21.736 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-29 19:11:21.854 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-29 19:22:58.552 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-29 19:23:02.379 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-29 19:23:02.515 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-29 19:29:03.759 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-29 19:29:07.178 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-29 19:29:07.300 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-29 19:33:48.282 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-29 19:33:50.325 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-29 19:33:50.393 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-29 19:35:44.190 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-29 19:35:46.278 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-29 19:35:46.340 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-29 19:44:44.005 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-29 19:44:47.465 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-29 19:44:47.578 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-29 19:45:24.923 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-29 19:45:28.206 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-29 19:45:28.330 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-29 19:45:49.574 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-29 19:45:53.061 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-29 19:45:53.204 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-29 19:46:23.291 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-29 19:46:25.633 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-29 19:46:25.809 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-29 19:52:15.807 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-29 19:52:17.945 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-29 19:52:18.009 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-29 19:55:18.259 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-29 19:55:22.457 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-29 19:55:22.587 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-29 19:56:09.112 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-29 19:56:11.188 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-29 19:56:11.265 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-29 19:59:21.341 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-29 19:59:23.498 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-29 19:59:23.642 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-29 20:01:50.694 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-29 20:01:53.220 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-29 20:01:53.397 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-29 20:03:42.640 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-29 20:03:45.002 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-29 20:03:45.172 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-29 20:04:21.064 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-29 20:04:24.679 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-29 20:04:24.824 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-29 20:04:54.505 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-29 20:04:57.955 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-29 20:04:58.111 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-29 20:05:39.663 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-29 20:05:43.069 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-29 20:05:43.185 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-29 20:06:38.728 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-29 20:06:42.463 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-29 20:06:42.634 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-29 20:13:12.877 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-29 20:13:17.423 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-29 20:13:17.569 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-29 20:13:37.890 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-29 20:13:41.284 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-29 20:13:41.412 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-29 20:15:20.987 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-29 20:15:24.101 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-29 20:15:24.297 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-29 20:16:07.082 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-29 20:16:10.393 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-29 20:16:10.522 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-29 20:17:27.788 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-29 20:17:31.128 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-29 20:17:31.252 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-29 20:18:26.393 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-29 20:18:29.843 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-29 20:18:29.977 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-29 20:19:02.485 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-29 20:19:06.081 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-29 20:19:06.205 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-29 20:21:14.033 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-29 20:21:18.122 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-29 20:21:18.271 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-29 20:22:10.924 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-29 20:22:14.635 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-29 20:22:14.752 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-29 20:22:37.645 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-29 20:22:41.341 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-29 20:22:41.486 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-29 20:25:18.510 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-29 20:25:22.000 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-29 20:25:22.151 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-29 20:34:27.810 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-29 20:34:30.121 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-29 20:34:30.194 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-29 20:35:43.050 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-29 20:35:45.089 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-29 20:35:45.157 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-07-29 20:36:23.712 [main] INFO  Project_Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-07-29 20:36:25.854 [main] INFO  Project_Drivers.DriverManager - WebDriver initialized successfully.
+2025-07-29 20:36:25.971 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+

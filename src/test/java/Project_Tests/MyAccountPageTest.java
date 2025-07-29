@@ -7,7 +7,7 @@ import org.testng.Assert;
 import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.Test;
 
-public class AccountPageTest extends BaseTest {
+public class MyAccountPageTest extends BaseTest {
 
     DashboardPage dashboard = new DashboardPage();
     MyAccountPage myAccountPage = new MyAccountPage();

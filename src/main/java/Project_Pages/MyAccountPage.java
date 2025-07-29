@@ -8,7 +8,8 @@ public class MyAccountPage {
 
     WebDriver driver = DriverManager.getDriver();
 
-    public void clickOnUserAccount() {
+    public void clickOnUserAccount()
+    {
         driver.findElement(MyAccountLocators.userAccountLink).click();
     }
 
