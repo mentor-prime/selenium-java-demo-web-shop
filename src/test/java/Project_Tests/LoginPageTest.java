@@ -18,7 +18,7 @@ public class LoginPageTest extends BaseTest {
         System.out.println(" Starting test: TC_LOGIN_002 - valid Credentails");
         dashboard.navigateToLoginPage();
         dashboard.enterEmail("test15@t.com");
-        dashboard.enterPassword("123456");
+        dashboard.enterPassword("qwerty@123456");
         dashboard.clickLogin();
         String actualUrl = driver.getCurrentUrl();
         Assert.assertTrue(actualUrl.contains("https://demowebshop.tricentis.com"),
