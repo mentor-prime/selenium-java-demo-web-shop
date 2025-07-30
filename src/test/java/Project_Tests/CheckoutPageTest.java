@@ -18,7 +18,7 @@ public class CheckoutPageTest {
     public void LoginDetails() {
         dashboard.navigateToLoginPage();
         dashboard.enterEmail("test15@t.com");
-        dashboard.enterPassword("123456");
+        dashboard.enterPassword("qwerty@123456");
         dashboard.clickLogin();
     }
 
