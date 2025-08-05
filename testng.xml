@@ -2,7 +2,16 @@
 <suite name="AutomationSuite">
     <test name="LoginTests">
         <classes>
-            <class name="LoginTest"/>
+            <class name="Tests.Checkout"/>
+            <class name="Tests.Dashboard"/>
+            <class name="Tests.Login"/>
+            <class name="Tests.MyAccount"/>
+            <class name="Tests.Plp"/>
+            <class name="Tests.Pdp"/>
+            <class name="Tests.Register"/>
+            <class name="Tests.Search"/>
+            <class name="Tests.ShoppingCart"/>
+            <class name="Tests.Wishlist"/>
         </classes>
     </test>
 </suite>
