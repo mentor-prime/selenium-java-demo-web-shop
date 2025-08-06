@@ -1,15 +1,21 @@
 package Pages;
 
-import Drivers.DriverManager;
 import Locators.RegisterLocators;
 import org.openqa.selenium.WebDriver;
 
+/**
+ * Page Object for the Register Page
+ */
 public class RegisterPage {
 
-    WebDriver driver = DriverManager.getDriver();
+    private final WebDriver driver;
+
+    public RegisterPage(WebDriver driver) {
+        this.driver = driver;
+    }
 
     public void navigateToRegisterPage() {
-        DriverManager.getDriver().get("https://demowebshop.tricentis.com/register");
+        driver.get("https://demowebshop.tricentis.com/register");
     }
 
     public void selectGender(String gender) {
@@ -45,30 +51,30 @@ public class RegisterPage {
     }
 
     public String getSuccessMessage() {
-        return driver.findElement(RegisterLocators.registerationSuccessMessage).getText();
+        return driver.findElement(RegisterLocators.registerationSuccessMessage).getText().trim();
     }
 
     public String getFirstNameError() {
-        return driver.findElement(RegisterLocators.firstNameError).getText();
+        return driver.findElement(RegisterLocators.firstNameError).getText().trim();
     }
 
     public String getLastNameError() {
-        return driver.findElement(RegisterLocators.lastNameError).getText();
+        return driver.findElement(RegisterLocators.lastNameError).getText().trim();
     }
 
     public String getEmailError() {
-        return driver.findElement(RegisterLocators.emailError).getText();
+        return driver.findElement(RegisterLocators.emailError).getText().trim();
     }
 
     public String getExistingEmailError() {
-        return driver.findElement(RegisterLocators.emailExistError).getText();
+        return driver.findElement(RegisterLocators.emailExistError).getText().trim();
     }
 
     public String getPasswordError() {
-        return driver.findElement(RegisterLocators.passwordError).getText();
+        return driver.findElement(RegisterLocators.passwordError).getText().trim();
     }
 
     public String getConfirmPasswordError() {
-        return driver.findElement(RegisterLocators.confirmPasswordError).getText();
+        return driver.findElement(RegisterLocators.confirmPasswordError).getText().trim();
     }
 }

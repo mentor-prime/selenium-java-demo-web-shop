@@ -3675,3 +3675,635 @@
 
 2025-08-05 23:12:16.236 [main] INFO  Base.BaseTest - Setting up test environment...
 2025-08-05 23:12:20.959 [main] INFO  Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-08-05 23:12:41.323 [main] INFO  Base.BaseTest - Tearing down test environment...
+2025-08-05 23:12:41.323 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:12:41.634 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:12:41.634 [main] INFO  Base.BaseTest - Test environment torn down successfully.
+2025-08-05 23:12:41.636 [main] INFO  Base.BaseTest - Setting up test environment...
+2025-08-05 23:12:41.636 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:12:43.294 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:12:47.761 [main] INFO  Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-08-05 23:12:48.260 [main] INFO  Base.BaseTest - Setting up test environment...
+2025-08-05 23:12:48.764 [main] INFO  Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-08-05 23:12:50.354 [main] INFO  Base.BaseTest - Tearing down test environment...
+2025-08-05 23:12:50.354 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:12:50.595 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:12:50.595 [main] INFO  Base.BaseTest - Test environment torn down successfully.
+2025-08-05 23:12:50.596 [main] INFO  Base.BaseTest - Setting up test environment...
+2025-08-05 23:12:50.596 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:12:52.335 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:12:56.442 [main] INFO  Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-08-05 23:12:58.169 [main] INFO  Drivers.DriverManager - Clicking on Logout link.
+2025-08-05 23:12:59.249 [main] INFO  Utils.CommonActions - Clicked on element located by: By.className: ico-logout
+2025-08-05 23:12:59.271 [main] INFO  Base.BaseTest - Tearing down test environment...
+2025-08-05 23:12:59.272 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:12:59.495 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:12:59.495 [main] INFO  Base.BaseTest - Test environment torn down successfully.
+2025-08-05 23:12:59.496 [main] INFO  Base.BaseTest - Setting up test environment...
+2025-08-05 23:12:59.496 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:13:01.141 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:13:05.107 [main] INFO  Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-08-05 23:13:07.593 [main] INFO  Utils.CommonActions - Clicked on element located by: By.className: ico-cart
+2025-08-05 23:13:07.645 [main] INFO  Utils.CommonActions - Retrieved text '(0)' from element located by: By.className: cart-qty
+2025-08-05 23:13:07.649 [main] INFO  Base.BaseTest - Tearing down test environment...
+2025-08-05 23:13:07.649 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:13:07.952 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:13:07.952 [main] INFO  Base.BaseTest - Test environment torn down successfully.
+2025-08-05 23:13:07.953 [main] INFO  Base.BaseTest - Setting up test environment...
+2025-08-05 23:13:07.954 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:13:10.102 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:13:11.396 [main] INFO  Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-08-05 23:13:16.974 [main] INFO  Base.BaseTest - Tearing down test environment...
+2025-08-05 23:13:16.974 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:13:17.229 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:13:17.229 [main] INFO  Base.BaseTest - Test environment torn down successfully.
+2025-08-05 23:13:17.230 [main] INFO  Base.BaseTest - Setting up test environment...
+2025-08-05 23:13:17.230 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:13:18.969 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:13:22.454 [main] INFO  Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-08-05 23:13:34.355 [main] INFO  Base.BaseTest - Tearing down test environment...
+2025-08-05 23:13:34.356 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:13:34.854 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:13:34.854 [main] INFO  Base.BaseTest - Test environment torn down successfully.
+2025-08-05 23:13:34.858 [main] INFO  Base.BaseTest - Setting up test environment...
+2025-08-05 23:13:34.859 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:13:37.418 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:13:41.736 [main] INFO  Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-08-05 23:13:42.256 [main] INFO  Base.BaseTest - Tearing down test environment...
+2025-08-05 23:13:42.256 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:13:42.783 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:13:42.784 [main] INFO  Base.BaseTest - Test environment torn down successfully.
+2025-08-05 23:13:42.787 [main] INFO  Base.BaseTest - Setting up test environment...
+2025-08-05 23:13:42.788 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:13:44.925 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:13:49.061 [main] INFO  Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-08-05 23:13:49.574 [main] INFO  Base.BaseTest - Tearing down test environment...
+2025-08-05 23:13:49.578 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:13:49.795 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:13:49.795 [main] INFO  Base.BaseTest - Test environment torn down successfully.
+2025-08-05 23:13:49.796 [main] INFO  Base.BaseTest - Setting up test environment...
+2025-08-05 23:13:49.797 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:13:50.996 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:13:55.501 [main] INFO  Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-08-05 23:13:55.994 [main] INFO  Base.BaseTest - Tearing down test environment...
+2025-08-05 23:13:55.994 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:13:56.232 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:13:56.233 [main] INFO  Base.BaseTest - Test environment torn down successfully.
+2025-08-05 23:13:56.235 [main] INFO  Base.BaseTest - Setting up test environment...
+2025-08-05 23:13:56.235 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:13:57.477 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:14:01.163 [main] INFO  Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-08-05 23:14:01.711 [main] INFO  Base.BaseTest - Tearing down test environment...
+2025-08-05 23:14:01.711 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:14:01.976 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:14:01.976 [main] INFO  Base.BaseTest - Test environment torn down successfully.
+2025-08-05 23:14:01.978 [main] INFO  Base.BaseTest - Setting up test environment...
+2025-08-05 23:14:01.978 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:14:03.874 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:14:07.340 [main] INFO  Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-08-05 23:14:07.860 [main] INFO  Base.BaseTest - Tearing down test environment...
+2025-08-05 23:14:07.860 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:14:08.105 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:14:08.105 [main] INFO  Base.BaseTest - Test environment torn down successfully.
+2025-08-05 23:14:08.108 [main] INFO  Base.BaseTest - Setting up test environment...
+2025-08-05 23:14:08.108 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:14:09.727 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:14:13.135 [main] INFO  Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-08-05 23:14:13.674 [main] INFO  Base.BaseTest - Setting up test environment...
+2025-08-05 23:14:14.260 [main] INFO  Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-08-05 23:14:14.743 [main] INFO  Base.BaseTest - Setting up test environment...
+2025-08-05 23:14:15.313 [main] INFO  Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-08-05 23:14:15.825 [main] INFO  Base.BaseTest - Setting up test environment...
+2025-08-05 23:14:16.378 [main] INFO  Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-08-05 23:14:16.912 [main] INFO  Base.BaseTest - Tearing down test environment...
+2025-08-05 23:14:16.912 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:14:17.163 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:14:17.164 [main] INFO  Base.BaseTest - Test environment torn down successfully.
+2025-08-05 23:14:17.165 [main] INFO  Base.BaseTest - Setting up test environment...
+2025-08-05 23:14:17.165 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:14:18.421 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:14:22.059 [main] INFO  Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-08-05 23:14:22.599 [main] INFO  Base.BaseTest - Tearing down test environment...
+2025-08-05 23:14:22.599 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:14:22.877 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:14:22.877 [main] INFO  Base.BaseTest - Test environment torn down successfully.
+2025-08-05 23:14:22.878 [main] INFO  Base.BaseTest - Setting up test environment...
+2025-08-05 23:14:22.879 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:14:24.745 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:14:28.933 [main] INFO  Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-08-05 23:14:29.481 [main] INFO  Base.BaseTest - Tearing down test environment...
+2025-08-05 23:14:29.481 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:14:29.710 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:14:29.710 [main] INFO  Base.BaseTest - Test environment torn down successfully.
+2025-08-05 23:14:29.711 [main] INFO  Base.BaseTest - Setting up test environment...
+2025-08-05 23:14:29.711 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:14:31.423 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:14:35.704 [main] INFO  Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-08-05 23:14:36.227 [main] INFO  Base.BaseTest - Tearing down test environment...
+2025-08-05 23:14:36.227 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:14:36.532 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:14:36.533 [main] INFO  Base.BaseTest - Test environment torn down successfully.
+2025-08-05 23:14:36.534 [main] INFO  Base.BaseTest - Setting up test environment...
+2025-08-05 23:14:36.534 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:14:38.383 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:14:42.138 [main] INFO  Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-08-05 23:14:42.679 [main] INFO  Base.BaseTest - Tearing down test environment...
+2025-08-05 23:14:42.679 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:14:43.014 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:14:43.014 [main] INFO  Base.BaseTest - Test environment torn down successfully.
+2025-08-05 23:14:43.016 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:14:44.781 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:14:48.352 [main] INFO  Base.BaseTest - Setting up test environment...
+2025-08-05 23:14:48.864 [main] INFO  Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-08-05 23:14:48.896 [main] INFO  Base.BaseTest - Tearing down test environment...
+2025-08-05 23:14:48.896 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:14:49.144 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:14:49.144 [main] INFO  Base.BaseTest - Test environment torn down successfully.
+2025-08-05 23:14:49.145 [main] INFO  Base.BaseTest - Setting up test environment...
+2025-08-05 23:14:49.145 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:14:50.778 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:14:54.720 [main] INFO  Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-08-05 23:14:54.724 [main] INFO  Base.BaseTest - Tearing down test environment...
+2025-08-05 23:14:54.724 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:14:54.953 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:14:54.953 [main] INFO  Base.BaseTest - Test environment torn down successfully.
+2025-08-05 23:14:54.954 [main] INFO  Base.BaseTest - Setting up test environment...
+2025-08-05 23:14:54.954 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:14:56.577 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:15:01.678 [main] INFO  Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-08-05 23:15:01.686 [main] INFO  Base.BaseTest - Tearing down test environment...
+2025-08-05 23:15:01.686 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:15:01.965 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:15:01.966 [main] INFO  Base.BaseTest - Test environment torn down successfully.
+2025-08-05 23:15:01.966 [main] INFO  Base.BaseTest - Setting up test environment...
+2025-08-05 23:15:01.966 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:15:03.498 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:15:06.988 [main] INFO  Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-08-05 23:15:06.990 [main] INFO  Base.BaseTest - Tearing down test environment...
+2025-08-05 23:15:06.990 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:15:07.224 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:15:07.224 [main] INFO  Base.BaseTest - Test environment torn down successfully.
+2025-08-05 23:15:07.225 [main] INFO  Base.BaseTest - Setting up test environment...
+2025-08-05 23:15:07.225 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:15:08.885 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:15:13.677 [main] INFO  Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-08-05 23:15:13.680 [main] INFO  Base.BaseTest - Tearing down test environment...
+2025-08-05 23:15:13.680 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:15:13.920 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:15:13.920 [main] INFO  Base.BaseTest - Test environment torn down successfully.
+2025-08-05 23:15:13.921 [main] INFO  Base.BaseTest - Setting up test environment...
+2025-08-05 23:15:13.921 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:15:15.068 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:15:18.538 [main] INFO  Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-08-05 23:15:19.008 [main] INFO  Base.BaseTest - Setting up test environment...
+2025-08-05 23:15:19.524 [main] INFO  Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-08-05 23:17:23.441 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:17:25.631 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:17:25.877 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\S framework\pseb-b3-playwright-java-dwt\testng.xml
+
+2025-08-05 23:17:25.944 [main] INFO  Base.BaseTest - Setting up test environment...
+2025-08-05 23:17:30.339 [main] INFO  Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-08-05 23:17:31.946 [main] INFO  Base.BaseTest - Tearing down test environment...
+2025-08-05 23:17:31.946 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:17:32.234 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:17:32.234 [main] INFO  Base.BaseTest - Test environment torn down successfully.
+2025-08-05 23:17:32.234 [main] INFO  Base.BaseTest - Setting up test environment...
+2025-08-05 23:17:32.234 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:17:33.894 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:17:37.993 [main] INFO  Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-08-05 23:17:38.504 [main] INFO  Base.BaseTest - Tearing down test environment...
+2025-08-05 23:17:38.505 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:17:38.764 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:17:38.765 [main] INFO  Base.BaseTest - Test environment torn down successfully.
+2025-08-05 23:17:38.766 [main] INFO  Base.BaseTest - Setting up test environment...
+2025-08-05 23:17:38.766 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:17:40.099 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:17:44.068 [main] INFO  Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-08-05 23:17:44.583 [main] INFO  Base.BaseTest - Tearing down test environment...
+2025-08-05 23:17:44.584 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:17:44.834 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:17:44.835 [main] INFO  Base.BaseTest - Test environment torn down successfully.
+2025-08-05 23:17:44.835 [main] INFO  Base.BaseTest - Setting up test environment...
+2025-08-05 23:17:44.836 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:17:46.188 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:17:49.592 [main] INFO  Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-08-05 23:17:50.053 [main] INFO  Base.BaseTest - Tearing down test environment...
+2025-08-05 23:17:50.053 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:17:50.309 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:17:50.310 [main] INFO  Base.BaseTest - Test environment torn down successfully.
+2025-08-05 23:17:50.311 [main] INFO  Base.BaseTest - Setting up test environment...
+2025-08-05 23:17:50.311 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:17:51.709 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:17:55.417 [main] INFO  Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-08-05 23:17:55.960 [main] INFO  Base.BaseTest - Tearing down test environment...
+2025-08-05 23:17:55.960 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:17:56.235 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:17:56.235 [main] INFO  Base.BaseTest - Test environment torn down successfully.
+2025-08-05 23:17:56.238 [main] INFO  Base.BaseTest - Setting up test environment...
+2025-08-05 23:17:56.239 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:17:57.743 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:18:02.189 [main] INFO  Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-08-05 23:18:03.960 [main] INFO  Base.BaseTest - Tearing down test environment...
+2025-08-05 23:18:03.960 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:18:04.229 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:18:04.229 [main] INFO  Base.BaseTest - Test environment torn down successfully.
+2025-08-05 23:18:04.230 [main] INFO  Base.BaseTest - Setting up test environment...
+2025-08-05 23:18:04.231 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:18:06.013 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:18:10.628 [main] INFO  Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-08-05 23:18:12.704 [main] INFO  Drivers.DriverManager - Clicking on Logout link.
+2025-08-05 23:18:13.825 [main] INFO  Utils.CommonActions - Clicked on element located by: By.className: ico-logout
+2025-08-05 23:18:13.844 [main] INFO  Base.BaseTest - Tearing down test environment...
+2025-08-05 23:18:13.845 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:18:14.150 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:18:14.150 [main] INFO  Base.BaseTest - Test environment torn down successfully.
+2025-08-05 23:18:14.151 [main] INFO  Base.BaseTest - Setting up test environment...
+2025-08-05 23:18:14.151 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:18:16.110 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:18:19.771 [main] INFO  Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-08-05 23:18:22.310 [main] INFO  Utils.CommonActions - Clicked on element located by: By.className: ico-cart
+2025-08-05 23:18:22.347 [main] INFO  Utils.CommonActions - Retrieved text '(0)' from element located by: By.className: cart-qty
+2025-08-05 23:18:22.350 [main] INFO  Base.BaseTest - Tearing down test environment...
+2025-08-05 23:18:22.350 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:18:22.620 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:18:22.620 [main] INFO  Base.BaseTest - Test environment torn down successfully.
+2025-08-05 23:18:22.621 [main] INFO  Base.BaseTest - Setting up test environment...
+2025-08-05 23:18:22.621 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:18:24.340 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:18:28.266 [main] INFO  Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-08-05 23:18:30.601 [main] INFO  Base.BaseTest - Tearing down test environment...
+2025-08-05 23:18:30.601 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:18:30.862 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:18:30.862 [main] INFO  Base.BaseTest - Test environment torn down successfully.
+2025-08-05 23:18:30.863 [main] INFO  Base.BaseTest - Setting up test environment...
+2025-08-05 23:18:30.863 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:18:32.319 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:18:37.257 [main] INFO  Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-08-05 23:18:45.859 [main] INFO  Base.BaseTest - Tearing down test environment...
+2025-08-05 23:18:45.859 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:18:46.118 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:18:46.119 [main] INFO  Base.BaseTest - Test environment torn down successfully.
+2025-08-05 23:18:46.120 [main] INFO  Base.BaseTest - Setting up test environment...
+2025-08-05 23:18:46.120 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:18:47.719 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:18:51.652 [main] INFO  Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-08-05 23:18:52.126 [main] INFO  Base.BaseTest - Setting up test environment...
+2025-08-05 23:18:52.678 [main] INFO  Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-08-05 23:18:53.140 [main] INFO  Base.BaseTest - Setting up test environment...
+2025-08-05 23:18:53.673 [main] INFO  Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-08-05 23:18:54.138 [main] INFO  Base.BaseTest - Setting up test environment...
+2025-08-05 23:18:54.676 [main] INFO  Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-08-05 23:18:55.141 [main] INFO  Base.BaseTest - Setting up test environment...
+2025-08-05 23:18:55.734 [main] INFO  Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-08-05 23:18:56.232 [main] INFO  Base.BaseTest - Tearing down test environment...
+2025-08-05 23:18:56.232 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:18:56.506 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:18:56.508 [main] INFO  Base.BaseTest - Test environment torn down successfully.
+2025-08-05 23:18:56.508 [main] INFO  Base.BaseTest - Setting up test environment...
+2025-08-05 23:18:56.508 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:18:57.725 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:19:01.196 [main] INFO  Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-08-05 23:19:01.719 [main] INFO  Base.BaseTest - Tearing down test environment...
+2025-08-05 23:19:01.720 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:19:01.984 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:19:01.984 [main] INFO  Base.BaseTest - Test environment torn down successfully.
+2025-08-05 23:19:01.985 [main] INFO  Base.BaseTest - Setting up test environment...
+2025-08-05 23:19:01.985 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:19:03.593 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:19:07.889 [main] INFO  Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-08-05 23:19:08.384 [main] INFO  Base.BaseTest - Tearing down test environment...
+2025-08-05 23:19:08.384 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:19:08.624 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:19:08.624 [main] INFO  Base.BaseTest - Test environment torn down successfully.
+2025-08-05 23:19:08.625 [main] INFO  Base.BaseTest - Setting up test environment...
+2025-08-05 23:19:08.625 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:19:09.962 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:19:13.870 [main] INFO  Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-08-05 23:19:14.424 [main] INFO  Base.BaseTest - Tearing down test environment...
+2025-08-05 23:19:14.424 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:19:14.669 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:19:14.669 [main] INFO  Base.BaseTest - Test environment torn down successfully.
+2025-08-05 23:19:14.670 [main] INFO  Base.BaseTest - Setting up test environment...
+2025-08-05 23:19:14.670 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:19:15.931 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:19:19.889 [main] INFO  Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-08-05 23:19:20.425 [main] INFO  Base.BaseTest - Tearing down test environment...
+2025-08-05 23:19:20.425 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:19:20.683 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:19:20.684 [main] INFO  Base.BaseTest - Test environment torn down successfully.
+2025-08-05 23:19:20.684 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:19:21.995 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:19:26.869 [main] INFO  Base.BaseTest - Setting up test environment...
+2025-08-05 23:19:27.361 [main] INFO  Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-08-05 23:19:27.390 [main] INFO  Base.BaseTest - Tearing down test environment...
+2025-08-05 23:19:27.390 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:19:27.628 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:19:27.628 [main] INFO  Base.BaseTest - Test environment torn down successfully.
+2025-08-05 23:19:27.629 [main] INFO  Base.BaseTest - Setting up test environment...
+2025-08-05 23:19:27.630 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:19:28.861 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:19:32.756 [main] INFO  Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-08-05 23:19:32.760 [main] INFO  Base.BaseTest - Tearing down test environment...
+2025-08-05 23:19:32.760 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:19:33.002 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:19:33.002 [main] INFO  Base.BaseTest - Test environment torn down successfully.
+2025-08-05 23:19:33.003 [main] INFO  Base.BaseTest - Setting up test environment...
+2025-08-05 23:19:33.003 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:19:34.384 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:19:38.386 [main] INFO  Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-08-05 23:19:38.391 [main] INFO  Base.BaseTest - Tearing down test environment...
+2025-08-05 23:19:38.391 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:19:38.635 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:19:38.635 [main] INFO  Base.BaseTest - Test environment torn down successfully.
+2025-08-05 23:19:38.636 [main] INFO  Base.BaseTest - Setting up test environment...
+2025-08-05 23:19:38.636 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:19:39.961 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:19:43.904 [main] INFO  Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-08-05 23:19:43.910 [main] INFO  Base.BaseTest - Tearing down test environment...
+2025-08-05 23:19:43.911 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:19:44.173 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:19:44.173 [main] INFO  Base.BaseTest - Test environment torn down successfully.
+2025-08-05 23:19:44.174 [main] INFO  Base.BaseTest - Setting up test environment...
+2025-08-05 23:19:44.174 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:19:45.296 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:19:48.984 [main] INFO  Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-08-05 23:19:48.987 [main] INFO  Base.BaseTest - Tearing down test environment...
+2025-08-05 23:19:48.987 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:19:49.232 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:19:49.232 [main] INFO  Base.BaseTest - Test environment torn down successfully.
+2025-08-05 23:19:49.233 [main] INFO  Base.BaseTest - Setting up test environment...
+2025-08-05 23:19:49.233 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:19:50.559 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:19:54.990 [main] INFO  Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-08-05 23:19:55.510 [main] INFO  Base.BaseTest - Setting up test environment...
+2025-08-05 23:19:56.061 [main] INFO  Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-08-05 23:20:36.423 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:20:38.844 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:20:39.163 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-08-05 23:20:39.238 [main] INFO  Base.BaseTest - Setting up test environment...
+2025-08-05 23:20:43.414 [main] INFO  Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-08-05 23:20:44.287 [main] INFO  Base.BaseTest - Tearing down test environment...
+2025-08-05 23:20:44.287 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:20:44.632 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:20:44.632 [main] INFO  Base.BaseTest - Test environment torn down successfully.
+2025-08-05 23:20:44.632 [main] INFO  Base.BaseTest - Setting up test environment...
+2025-08-05 23:20:44.632 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:20:46.560 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:20:50.002 [main] INFO  Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-08-05 23:20:50.495 [main] INFO  Base.BaseTest - Tearing down test environment...
+2025-08-05 23:20:50.495 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:20:50.745 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:20:50.745 [main] INFO  Base.BaseTest - Test environment torn down successfully.
+2025-08-05 23:20:50.746 [main] INFO  Base.BaseTest - Setting up test environment...
+2025-08-05 23:20:50.747 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:20:52.030 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:20:56.455 [main] INFO  Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-08-05 23:20:56.960 [main] INFO  Base.BaseTest - Tearing down test environment...
+2025-08-05 23:20:56.961 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:20:57.248 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:20:57.248 [main] INFO  Base.BaseTest - Test environment torn down successfully.
+2025-08-05 23:20:57.249 [main] INFO  Base.BaseTest - Setting up test environment...
+2025-08-05 23:20:57.249 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:20:58.641 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:21:02.436 [main] INFO  Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-08-05 23:21:02.949 [main] INFO  Base.BaseTest - Tearing down test environment...
+2025-08-05 23:21:02.949 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:21:03.166 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:21:03.166 [main] INFO  Base.BaseTest - Test environment torn down successfully.
+2025-08-05 23:21:03.169 [main] INFO  Base.BaseTest - Setting up test environment...
+2025-08-05 23:21:03.169 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:21:04.763 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:21:08.888 [main] INFO  Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-08-05 23:21:11.390 [main] INFO  Utils.CommonActions - Clicked on element located by: By.className: ico-cart
+2025-08-05 23:21:11.429 [main] INFO  Utils.CommonActions - Retrieved text '(0)' from element located by: By.className: cart-qty
+2025-08-05 23:21:11.434 [main] INFO  Base.BaseTest - Tearing down test environment...
+2025-08-05 23:21:11.434 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:21:11.648 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:21:11.648 [main] INFO  Base.BaseTest - Test environment torn down successfully.
+2025-08-05 23:21:11.649 [main] INFO  Base.BaseTest - Setting up test environment...
+2025-08-05 23:21:11.650 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:21:12.912 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:21:16.712 [main] INFO  Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-08-05 23:21:17.250 [main] INFO  Base.BaseTest - Tearing down test environment...
+2025-08-05 23:21:17.251 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:21:17.501 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:21:17.501 [main] INFO  Base.BaseTest - Test environment torn down successfully.
+2025-08-05 23:21:17.502 [main] INFO  Base.BaseTest - Setting up test environment...
+2025-08-05 23:21:17.502 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:21:19.176 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:21:23.553 [main] INFO  Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-08-05 23:21:24.107 [main] INFO  Base.BaseTest - Tearing down test environment...
+2025-08-05 23:21:24.107 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:21:24.465 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:21:24.469 [main] INFO  Base.BaseTest - Test environment torn down successfully.
+2025-08-05 23:21:24.469 [main] INFO  Base.BaseTest - Setting up test environment...
+2025-08-05 23:21:24.469 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:21:25.639 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:21:29.452 [main] INFO  Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-08-05 23:21:30.007 [main] INFO  Base.BaseTest - Tearing down test environment...
+2025-08-05 23:21:30.007 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:21:30.248 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:21:30.248 [main] INFO  Base.BaseTest - Test environment torn down successfully.
+2025-08-05 23:21:30.249 [main] INFO  Base.BaseTest - Setting up test environment...
+2025-08-05 23:21:30.249 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:21:31.611 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:21:35.568 [main] INFO  Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-08-05 23:21:36.108 [main] INFO  Base.BaseTest - Tearing down test environment...
+2025-08-05 23:21:36.109 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:21:36.378 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:21:36.378 [main] INFO  Base.BaseTest - Test environment torn down successfully.
+2025-08-05 23:21:36.379 [main] INFO  Base.BaseTest - Setting up test environment...
+2025-08-05 23:21:36.380 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:21:37.612 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:21:41.063 [main] INFO  Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-08-05 23:21:41.604 [main] INFO  Base.BaseTest - Tearing down test environment...
+2025-08-05 23:21:41.604 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:21:41.854 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:21:41.854 [main] INFO  Base.BaseTest - Test environment torn down successfully.
+2025-08-05 23:21:41.855 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:21:43.295 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:21:48.154 [main] INFO  Base.BaseTest - Setting up test environment...
+2025-08-05 23:21:48.666 [main] INFO  Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-08-05 23:21:48.790 [main] INFO  Base.BaseTest - Tearing down test environment...
+2025-08-05 23:21:48.790 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:21:49.070 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:21:49.070 [main] INFO  Base.BaseTest - Test environment torn down successfully.
+2025-08-05 23:21:49.071 [main] INFO  Base.BaseTest - Setting up test environment...
+2025-08-05 23:21:49.071 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:21:50.307 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:21:53.722 [main] INFO  Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-08-05 23:21:53.727 [main] INFO  Base.BaseTest - Tearing down test environment...
+2025-08-05 23:21:53.727 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:21:53.986 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:21:53.986 [main] INFO  Base.BaseTest - Test environment torn down successfully.
+2025-08-05 23:21:53.987 [main] INFO  Base.BaseTest - Setting up test environment...
+2025-08-05 23:21:53.987 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:21:55.553 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:22:00.176 [main] INFO  Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-08-05 23:22:00.370 [main] INFO  Base.BaseTest - Tearing down test environment...
+2025-08-05 23:22:00.371 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:22:00.682 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:22:00.683 [main] INFO  Base.BaseTest - Test environment torn down successfully.
+2025-08-05 23:22:00.684 [main] INFO  Base.BaseTest - Setting up test environment...
+2025-08-05 23:22:00.684 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:22:02.356 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:22:06.636 [main] INFO  Base.BaseTest - Navigated to URL: https://demowebshop.tricentis.com/
+2025-08-05 23:22:06.642 [main] INFO  Base.BaseTest - Tearing down test environment...
+2025-08-05 23:22:06.643 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:22:06.983 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:22:06.984 [main] INFO  Base.BaseTest - Test environment torn down successfully.
+2025-08-05 23:34:07.937 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:34:11.398 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:34:11.674 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\S framework\pseb-b3-playwright-java-dwt\testng.xml
+
+2025-08-05 23:34:34.947 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:34:35.297 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:34:35.297 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:34:36.421 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:34:43.120 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:34:43.390 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:34:43.391 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:34:44.826 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:34:49.982 [main] INFO  Drivers.DriverManager - Clicking on Logout link.
+2025-08-05 23:34:51.004 [main] INFO  Utils.CommonActions - Clicked on element located by: By.className: ico-logout
+2025-08-05 23:34:51.056 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:34:51.328 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:34:51.329 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:34:52.886 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:34:59.198 [main] INFO  Utils.CommonActions - Clicked on element located by: By.className: ico-cart
+2025-08-05 23:34:59.231 [main] INFO  Utils.CommonActions - Retrieved text '(0)' from element located by: By.className: cart-qty
+2025-08-05 23:34:59.261 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:34:59.501 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:34:59.504 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:35:00.999 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:35:07.230 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:35:07.475 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:35:07.477 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:35:08.767 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:35:21.965 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:35:22.239 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:35:22.240 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:35:23.796 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:35:27.087 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:35:27.311 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:35:27.313 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:35:28.735 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:35:31.552 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:35:31.790 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:35:31.791 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:35:33.302 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:35:36.157 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:35:36.387 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:35:36.389 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:35:37.941 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:35:41.009 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:35:41.243 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:35:41.244 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:35:42.831 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:35:45.687 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:35:45.957 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:35:45.960 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:35:47.437 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:35:51.486 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:35:51.752 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:35:51.754 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:35:53.386 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:35:56.443 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:35:56.709 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:35:56.711 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:35:58.197 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:36:00.858 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:36:01.140 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:36:01.141 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:36:02.746 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:36:05.327 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:36:05.572 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:36:05.573 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:36:07.103 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:36:10.348 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:36:10.617 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:36:10.618 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:36:12.233 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:36:16.078 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:36:16.331 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:36:16.333 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:36:17.727 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:36:17.763 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:36:18.195 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:36:18.198 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:36:20.033 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:36:20.060 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:36:20.470 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:36:20.473 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:36:22.187 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:36:22.205 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:36:22.640 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:36:22.644 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:36:24.471 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:36:24.490 [main] INFO  Drivers.DriverManager - Quitting WebDriver instance.
+2025-08-05 23:36:24.937 [main] INFO  Drivers.DriverManager - WebDriver instance quit successfully.
+2025-08-05 23:36:24.938 [main] INFO  Drivers.DriverManager - Initializing WebDriver for browser: chrome
+2025-08-05 23:36:26.716 [main] INFO  Drivers.DriverManager - WebDriver initialized successfully.
+2025-08-05 23:39:38.986 [main] ERROR Drivers.DriverManager - WebDriver instance is null. initDriver() was not called or failed.
+2025-08-05 23:40:56.753 [main] ERROR Drivers.DriverManager - WebDriver instance is null. initDriver() was not called or failed.
+2025-08-06 22:00:39.089 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-08-06 22:04:37.620 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-08-06 22:07:56.463 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-08-06 22:14:06.322 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-08-06 22:19:20.901 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-08-06 22:22:27.003 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-08-06 23:03:10.305 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-08-06 23:05:12.226 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\S framework\pseb-b3-playwright-java-dwt\testng.xml
+
+2025-08-06 23:07:01.797 [main] INFO  Utils.CommonActions - Clicked on element located by: By.className: ico-logout
+2025-08-06 23:07:10.118 [main] INFO  Utils.CommonActions - Clicked on element located by: By.className: ico-cart
+2025-08-06 23:07:10.158 [main] INFO  Utils.CommonActions - Retrieved text '(3)' from element located by: By.className: cart-qty
+2025-08-06 23:13:10.985 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-08-06 23:17:16.782 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-08-06 23:18:43.961 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-08-06 23:19:02.690 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-08-06 23:20:13.581 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-08-06 23:24:36.619 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-08-06 23:25:58.782 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-08-06 23:26:15.857 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\abbasusm\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-08-06 23:28:27.733 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\S framework\pseb-b3-playwright-java-dwt\testng.xml
+
+2025-08-06 23:30:28.359 [main] INFO  Utils.CommonActions - Clicked on element located by: By.className: ico-logout
+2025-08-06 23:30:38.112 [main] INFO  Utils.CommonActions - Clicked on element located by: By.className: ico-cart
+2025-08-06 23:30:38.158 [main] INFO  Utils.CommonActions - Retrieved text '(0)' from element located by: By.className: cart-qty

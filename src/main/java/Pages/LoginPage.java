@@ -1,12 +1,15 @@
-package Pages; // IMPORTANT: Ensure this package name matches your setup (e.g., Pages)
+package Pages;
 
-import Drivers.DriverManager;
 import Locators.LoginLocators;
 import org.openqa.selenium.WebDriver;
 
-
 public class LoginPage {
-    WebDriver driver = DriverManager.getDriver();
+
+    private final WebDriver driver;
+
+    public LoginPage(WebDriver driver) {
+        this.driver = driver;
+    }
 
     public String getEmailErrorMessage() {
         return driver.findElement(LoginLocators.emailErrorMessage).getText().trim();
@@ -19,5 +22,4 @@ public class LoginPage {
     public String getLoginErrorMessage() {
         return driver.findElement(LoginLocators.loginErrorMessage).getText().trim();
     }
-
 }

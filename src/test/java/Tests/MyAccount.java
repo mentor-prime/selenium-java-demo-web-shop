@@ -9,10 +9,14 @@ import org.testng.annotations.Test;
 
 public class MyAccount extends BaseTest {
 
-    DashboardPage dashboard = new DashboardPage();
-    MyAccountPage myAccountPage = new MyAccountPage();
+    DashboardPage dashboard;
+    MyAccountPage myAccountPage;
+
     @BeforeMethod
     public void LoginDetails() {
+        dashboard = new DashboardPage(getDriver());
+        myAccountPage = new MyAccountPage(getDriver());  // Properly initialized with WebDriver
+
         dashboard.navigateToLoginPage();
         dashboard.enterEmail("test15@t.com");
         dashboard.enterPassword("qwerty@123456");
@@ -21,79 +25,73 @@ public class MyAccount extends BaseTest {
 
     @Test(description = "TC_MyAccount_001 - Verify 'My account - Orders' page title")
     public void TC_MyAccount_001_verifyOrdersPageTitle() throws InterruptedException {
-        // Step 1: Login
-        // Step 2: Navigate to My Account > Orders
         myAccountPage.clickOnUserAccount();
-        Thread.sleep(2000); // Waits for 3 seconds
+        Thread.sleep(2000);
         myAccountPage.clickOnOrderslink();
-        // Step 3: Verify Page Title
-        String message  = myAccountPage.getAccountHeadingText();
-        Thread.sleep(2000);
+
+        String message = myAccountPage.getAccountHeadingText();
         System.out.println("Displayed message: " + message);
-        Thread.sleep(2000);
-        Assert.assertTrue(message.contains("My account - Orders"));
+
+        Assert.assertTrue(message.contains("My account - Orders"),
+                "Expected heading 'My account - Orders' not found!");
     }
 
     @Test(description = "TC_MyAccount_002 - Verify 'No orders' message is displayed when there are no orders")
     public void TC_MyAccount_002_verifyNoOrdersMessageIsDisplayed() throws InterruptedException {
-        // Step 1: Login
-        // Step 2: Navigate to My Account > Orders
         myAccountPage.clickOnUserAccount();
-        Thread.sleep(3000); // Waits for 3 seconds
+        Thread.sleep(2000);
         myAccountPage.clickOnOrderslink();
-        Thread.sleep(3000);
-        // Navigate to Orders page if needed (assumes already on it)
+        Thread.sleep(2000);
+
         String message = myAccountPage.getNoOrdersMessage();
         System.out.println("Displayed message: " + message);
-        Assert.assertTrue(message.contains("No orders"));
+
+        Assert.assertTrue(message.contains("No orders"),
+                "Expected 'No orders' message was not displayed.");
     }
 
     @Test(description = "TC_MyAccount_003 - Verify that all order details are visible")
     public void TC_MyAccount_003_verifyOrderDetails() throws InterruptedException {
-        // Step 1: Login
-        // Step 2: Navigate to My Account > Orders
         myAccountPage.clickOnUserAccount();
-        Thread.sleep(3000); // Waits for 3 seconds
+        Thread.sleep(2000);
         myAccountPage.clickOnOrderslink();
-        Thread.sleep(3000);
-        // Step 2: Verify visibility of each order detail
-        Assert.assertTrue(myAccountPage.isOrderNumberVisible());
-        Assert.assertTrue(myAccountPage.isOrderStatusVisible());
-        Assert.assertTrue(myAccountPage.isOrderDateVisible());
-        Assert.assertTrue(myAccountPage.isOrderTotalVisible());
-        System.out.println(" All order details are displayed as expected.");
+        Thread.sleep(2000);
+
+        Assert.assertTrue(myAccountPage.isOrderNumberVisible(), "Order number is not visible.");
+        Assert.assertTrue(myAccountPage.isOrderStatusVisible(), "Order status is not visible.");
+        Assert.assertTrue(myAccountPage.isOrderDateVisible(), "Order date is not visible.");
+        Assert.assertTrue(myAccountPage.isOrderTotalVisible(), "Order total is not visible.");
+
+        System.out.println("All order details are displayed as expected.");
     }
 
     @Test(description = "TC_MyAccount_004 - Verify clicking on 'Details' redirects to order information page")
     public void TC_MyAccount_004_verifyOrderDetailsRedirection() throws InterruptedException {
-        // Step 1: Login
-        // Step 2: Navigate to My Account > Orders
         myAccountPage.clickOnUserAccount();
-        Thread.sleep(3000); // Waits for 3 seconds
+        Thread.sleep(2000);
         myAccountPage.clickOnOrderslink();
-        Thread.sleep(3000);
-        myAccountPage.clickDetailsButton();    // Click on 'Details' button
-        // Assertion: Check if redirected to Order Information page
+        Thread.sleep(2000);
+
+        myAccountPage.clickDetailsButton();
         Assert.assertTrue(myAccountPage.isOrderInformationPageDisplayed(),
                 "Failed to navigate to Order Information page after clicking Details.");
-        System.out.println(" Successfully navigated to Order Information page.");
+
+        System.out.println("Successfully navigated to Order Information page.");
     }
 
     @Test(description = "TC_MyAccount_005 - Verify clicking on PDF Invoice generates and downloads the invoice")
     public void TC_MyAccount_005_verifyPDFInvoiceDownload() throws InterruptedException {
-        // Step 1: Login
-        // Step 2: Navigate to My Account > Orders
         myAccountPage.clickOnUserAccount();
-        Thread.sleep(3000); // Waits for 3 seconds
+        Thread.sleep(2000);
         myAccountPage.clickOnOrderslink();
-        Thread.sleep(3000);
+        Thread.sleep(2000);
         myAccountPage.clickDetailsButton();
-        Assert.assertTrue(myAccountPage.isOrderInformationPageDisplayed());
-        Thread.sleep(3000);// Click on 'Details' button
+        Thread.sleep(2000);
+
+        Assert.assertTrue(myAccountPage.isOrderInformationPageDisplayed(),
+                "Order Information page not displayed.");
+
         myAccountPage.clickPDFInvoiceButton();
-        Thread.sleep(3000);// Click PDF Invoice
-        // Print to console for manual verification (since file download can't be asserted here directly)
         System.out.println("Clicked on 'PDF Invoice' button. Check Downloads folder for invoice file.");
     }
-
 }

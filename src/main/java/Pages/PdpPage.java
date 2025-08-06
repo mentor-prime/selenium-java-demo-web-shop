@@ -1,6 +1,5 @@
 package Pages;
 
-import Drivers.DriverManager;
 import Locators.PdpLocators;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
@@ -9,11 +8,15 @@ import org.testng.Assert;
 import java.util.List;
 
 public class PdpPage {
+    private final WebDriver driver;
 
-    WebDriver driver = DriverManager.getDriver();
+    public PdpPage(WebDriver driver) {
+        this.driver = driver;
+    }
 
     public void productDetailsVisible() {
-        Assert.assertTrue(driver.findElement(PdpLocators.productDetails).isDisplayed());
+        Assert.assertTrue(driver.findElement(PdpLocators.productDetails).isDisplayed(),
+                "Product details section is not visible!");
     }
 
     public void enterQuantity(String quantity) {
@@ -38,10 +41,11 @@ public class PdpPage {
     }
 
     public void productPriceVisible() {
-        Assert.assertTrue(driver.findElement(PdpLocators.productPrices).isDisplayed());
+        Assert.assertTrue(driver.findElement(PdpLocators.productPrices).isDisplayed(),
+                "Product price is not visible!");
     }
 
-    public void clickproduct(){
+    public void clickProduct() {
         driver.findElement(PdpLocators.productName).click();
     }
 }

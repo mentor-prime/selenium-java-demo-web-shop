@@ -1,6 +1,5 @@
 package Pages;
 
-import Drivers.DriverManager;
 import Locators.SearchLocators;
 import org.openqa.selenium.Keys;
 import org.openqa.selenium.WebDriver;
@@ -8,7 +7,11 @@ import org.openqa.selenium.WebElement;
 
 public class SearchPage {
 
-    WebDriver driver = DriverManager.getDriver();
+    private final WebDriver driver;
+
+    public SearchPage(WebDriver driver) {
+        this.driver = driver;
+    }
 
     public void navigateToHomePage() {
         driver.get("https://demowebshop.tricentis.com/");
@@ -37,7 +40,8 @@ public class SearchPage {
     }
 
     public void enterSearchTextAndPressEnter(String text) {
-        driver.findElement(SearchLocators.searchBarField).clear();
-        driver.findElement(SearchLocators.searchBarField).sendKeys(text + Keys.ENTER);
+        WebElement input = driver.findElement(SearchLocators.searchBarField);
+        input.clear();
+        input.sendKeys(text + Keys.ENTER);
     }
 }

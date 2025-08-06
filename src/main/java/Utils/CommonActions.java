@@ -1,7 +1,8 @@
 package Utils; // IMPORTANT: Ensure this package name matches your setup (e.g., Utils)
-import Drivers.DriverManager; // IMPORTANT: Ensure this import matches your DriverManager's package
+
 import Config.ConfigReader; // IMPORTANT: Ensure this import matches your ConfigReader's package
 import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.WebDriverWait;
@@ -13,19 +14,19 @@ import org.apache.logging.log4j.Logger;
  * CommonActions class provides a set of reusable methods for common Selenium interactions.
  * This centralizes actions like clicking, typing, waiting for elements, etc.,
  * promoting code reusability and making tests more robust by incorporating explicit waits.
- * This can be seen as a step towards the Strategy pattern, where different waiting
- * or interaction strategies could be implemented.
  */
 public class CommonActions {
 
     private static final Logger logger = LogManager.getLogger(CommonActions.class);
+    private WebDriver driver; // Instance of WebDriver
 
     /**
-     * Private constructor to prevent instantiation of this utility class.
-     * This class is designed to be used with static methods only.
+     * Constructor to initialize CommonActions with a WebDriver instance.
+     *
+     * @param driver The WebDriver instance to be used for interactions.
      */
-    private CommonActions() {
-        // No instantiation
+    public CommonActions(WebDriver driver) {
+        this.driver = driver;
     }
 
     /**
@@ -33,7 +34,7 @@ public class CommonActions {
      *
      * @param by The By locator of the element to click.
      */
-    public static void clickElement(By by) {
+    public void clickElement(By by) {
         try {
             WebElement element = waitForElementToBeClickable(by);
             element.click();
@@ -50,7 +51,7 @@ public class CommonActions {
      * @param by The By locator of the input field.
      * @param text The text to enter.
      */
-    public static void enterText(By by, String text) {
+    public void enterText(By by, String text) {
         try {
             WebElement element = waitForElementToBeVisible(by);
             element.clear(); // Clear existing text
@@ -68,7 +69,7 @@ public class CommonActions {
      * @param by The By locator of the element.
      * @return The text of the element.
      */
-    public static String getElementText(By by) {
+    public String getElementText(By by) {
         try {
             WebElement element = waitForElementToBeVisible(by);
             String text = element.getText();
@@ -86,7 +87,7 @@ public class CommonActions {
      * @param by The By locator of the element.
      * @return true if the element is displayed, false otherwise.
      */
-    public static boolean isElementDisplayed(By by) {
+    public boolean isElementDisplayed(By by) {
         try {
             WebElement element = waitForElementToBeVisible(by);
             boolean isDisplayed = element.isDisplayed();
@@ -105,7 +106,7 @@ public class CommonActions {
      * @param by The By locator of the element to wait for.
      * @return The WebElement once it is visible.
      */
-    public static WebElement waitForElementToBeVisible(By by) {
+    public WebElement waitForElementToBeVisible(By by) {
         WebDriverWait wait = getWebDriverWait();
         logger.debug("Waiting for element to be visible: " + by.toString());
         return wait.until(ExpectedConditions.visibilityOfElementLocated(by));
@@ -118,7 +119,7 @@ public class CommonActions {
      * @param by The By locator of the element to wait for.
      * @return The WebElement once it is clickable.
      */
-    public static WebElement waitForElementToBeClickable(By by) {
+    public WebElement waitForElementToBeClickable(By by) {
         WebDriverWait wait = getWebDriverWait();
         logger.debug("Waiting for element to be clickable: " + by.toString());
         return wait.until(ExpectedConditions.elementToBeClickable(by));
@@ -129,8 +130,8 @@ public class CommonActions {
      *
      * @return A new WebDriverWait instance.
      */
-    private static WebDriverWait getWebDriverWait() {
+    private WebDriverWait getWebDriverWait() {
         int explicitWait = Integer.parseInt(ConfigReader.getProperty("explicit.wait"));
-        return new WebDriverWait(DriverManager.getDriver(), Duration.ofSeconds(explicitWait));
+        return new WebDriverWait(driver, Duration.ofSeconds(explicitWait));
     }
 }

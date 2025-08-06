@@ -1,37 +1,58 @@
 package Pages;
 
-import Drivers.DriverManager;
-import org.openqa.selenium.WebDriver;
 import Locators.CheckoutLocators;
+import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.support.ui.Select;
 
-
 public class CheckoutPage {
-    WebDriver driver = DriverManager.getDriver();
+    private WebDriver driver;
 
+    public CheckoutPage(WebDriver driver) {
+        this.driver = driver;
+    }
+
+    // ----------- Cart Actions -----------
     public void clickAddToCart() {
         driver.findElement(CheckoutLocators.addToCartBtn).click();
     }
 
     public void goToCart() {
         driver.findElement(CheckoutLocators.shoppingCartButton).click();
-//        driver.findElement(CheckoutLocators.goToCartButton).click();
     }
 
     public void searchProduct(String productName) {
         driver.findElement(CheckoutLocators.searchBoxText).sendKeys(productName);
     }
 
+    public void updateProductQuantity(String quantity) {
+        driver.findElement(CheckoutLocators.quantityInput).clear();
+        driver.findElement(CheckoutLocators.quantityInput).sendKeys(quantity);
+    }
+
+    public void clickUpdateCartButton() {
+        driver.findElement(CheckoutLocators.updateCartButton).click();
+    }
+
+    public String getUpdatedQuantity() {
+        return driver.findElement(CheckoutLocators.quantityInput).getAttribute("value");
+    }
+
+    public boolean isCartEmptyMessageDisplayed(String expectedMessage) {
+        String actualMessage = driver.findElement(CheckoutLocators.cartEmptyMessage).getText();
+        return actualMessage.equals(expectedMessage);
+    }
+
+    public boolean verifyPageTitle(String expectedTitle) {
+        return driver.findElement(CheckoutLocators.pageHeading).getText().equals(expectedTitle);
+    }
+
+    // ----------- Checkout Process -----------
     public void acceptTermsAndConditions() {
         driver.findElement(CheckoutLocators.termsAndCondition).click();
     }
 
     public void proceedToCheckout() {
         driver.findElement(CheckoutLocators.checkOut).click();
-    }
-
-    public void selectAddNewAddress() {
-        new Select(driver.findElement(CheckoutLocators.billingAddressDropdown)).selectByVisibleText("New Address");
     }
 
     public void clickContinueBilling() {
@@ -81,15 +102,12 @@ public class CheckoutPage {
         driver.findElement(CheckoutLocators.continuePayment).click();
     }
 
-    public boolean isCODConfirmationVisible() {
-        return driver.findElement(CheckoutLocators.paymentConfirmationText_COD).isDisplayed();
-    }
-
     public void clickContinuePaymentInfo() {
         driver.findElement(CheckoutLocators.continuePaymentInfo).click();
     }
 
-    public void enterCreditCardDetails(String cardTypeValue, String holderName, String number, String month, String year, String code) {
+    public void enterCreditCardDetails(String cardTypeValue, String holderName, String number,
+                                       String month, String year, String code) {
         new Select(driver.findElement(CheckoutLocators.cardType)).selectByVisibleText(cardTypeValue);
         driver.findElement(CheckoutLocators.cardHolderName).sendKeys(holderName);
         driver.findElement(CheckoutLocators.cardNumber).sendKeys(number);
@@ -111,55 +129,25 @@ public class CheckoutPage {
     }
 
     public boolean isOrderConfirmationDisplayed() {
-        return driver.findElement(CheckoutLocators.assertOrderConfirmation).getText().contains("successfully processed");
+        return driver.findElement(CheckoutLocators.assertOrderConfirmation)
+                .getText().contains("successfully processed");
     }
 
     public void clickFinalContinueButton() {
         driver.findElement(CheckoutLocators.lastBtn).click();
     }
 
-    public boolean verifyPageTitle(String expectedTitle) {
-        return driver.findElement(CheckoutLocators.pageHeading).getText().equals(expectedTitle);
-    }
-
-    public boolean isCartEmptyMessageDisplayed(String expectedMessage) {
-        String actualMessage = driver.findElement(CheckoutLocators.cartEmptyMessage).getText();
-        return actualMessage.equals(expectedMessage);
-    }
-
-    // 1. Update quantity input field
-    public void updateProductQuantity(String quantity) {
-        driver.findElement(CheckoutLocators.quantityInput).clear();
-        driver.findElement(CheckoutLocators.quantityInput).sendKeys(quantity);
-    }
-
-    // 2. Click the 'Update cart' button
-    public void clickUpdateCartButton() {
-        driver.findElement(CheckoutLocators.updateCartButton).click();
-    }
-
-    // 3. Get the updated quantity value
-    public String getUpdatedQuantity() {
-        return driver.findElement(CheckoutLocators.quantityInput).getAttribute("value");
-    }
-
-    // Enters a coupon/promo code
+    // ----------- Promo Code -----------
     public void enterCouponCode(String code) {
         driver.findElement(CheckoutLocators.couponCodeField).clear();
         driver.findElement(CheckoutLocators.couponCodeField).sendKeys(code);
     }
 
-    // Clicks the "Apply" button for promo code
     public void clickApplyCouponCode() {
         driver.findElement(CheckoutLocators.applyCouponButton).click();
     }
 
-    // Verifies if an error message is displayed
     public boolean isInvalidCouponCodeMessageDisplayed() {
         return driver.findElement(CheckoutLocators.invalidCouponMessage).isDisplayed();
     }
-
-
-
-
 }

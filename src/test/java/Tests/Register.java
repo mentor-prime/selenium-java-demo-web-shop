@@ -1,17 +1,25 @@
 package Tests;
+
 import Base.BaseTest;
 import Pages.RegisterPage;
 import org.testng.Assert;
+import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.Test;
 
 public class Register extends BaseTest {
 
-    RegisterPage registerPage = new RegisterPage();
+    RegisterPage registerPage;
+
+    @BeforeMethod
+    public void setup() {
+        registerPage = new RegisterPage(getDriver());
+    }
 
     @Test(description = "TC_REGISTER_001 - Verify that a new user can register with valid details.")
     public void TC_REGISTER_001_verifyValidRegistration() {
         System.out.println("Navigating to Registration Page...");
         registerPage.navigateToRegisterPage();
+
         System.out.println("Filling registration form with valid data...");
         registerPage.selectGender("male");
         registerPage.enterFirstName("danyal");
@@ -19,8 +27,10 @@ public class Register extends BaseTest {
         registerPage.enterEmail("danyaltester8445@gmail.com");
         registerPage.enterPassword("123456");
         registerPage.enterConfirmPassword("123456");
+
         System.out.println("Submitting the registration form...");
         registerPage.clickRegisterButton();
+
         System.out.println("Verifying success message...");
         Assert.assertTrue(registerPage.getSuccessMessage().contains("Your registration completed"),
                 "Expected registration success message not found!");
@@ -30,9 +40,9 @@ public class Register extends BaseTest {
     public void TC_REGISTER_002_verifyRegistrationWithEmptyFields() {
         System.out.println("Navigating to Registration Page...");
         registerPage.navigateToRegisterPage();
-        registerPage.selectGender("Male");  // Assuming this method handles male selection
-        registerPage.clickRegisterButton(); // Click without filling other fields
-        // Now assert that all required field errors are shown
+        registerPage.selectGender("Male");  // Only gender selected
+        registerPage.clickRegisterButton();
+
         Assert.assertTrue(registerPage.getFirstNameError().contains("First name is required."));
         Assert.assertTrue(registerPage.getLastNameError().contains("Last name is required."));
         Assert.assertTrue(registerPage.getEmailError().contains("Email is required."));
@@ -44,16 +54,19 @@ public class Register extends BaseTest {
     public void TC_REGISTER_003_verifyRegistrationWithMismatchedPasswords() {
         System.out.println("Navigating to Registration Page...");
         registerPage.navigateToRegisterPage();
+
         registerPage.selectGender("Male");
         registerPage.enterFirstName("danyal");
         registerPage.enterLastName("tester");
         registerPage.enterEmail("danyaltester@gmail.com");
         registerPage.enterPassword("tester12345");
-        registerPage.enterConfirmPassword("Password125");//password are mismatched
+        registerPage.enterConfirmPassword("Password125"); // mismatched
+
         registerPage.clickRegisterButton();
-        String errorMsg = registerPage.getConfirmPasswordError();  // This should point to the specific password mismatch error
-        // Log the actual error message to console
+
+        String errorMsg = registerPage.getConfirmPasswordError();
         System.out.println("Password : " + errorMsg);
+
         Assert.assertTrue(errorMsg.contains("The password and confirmation password do not match."));
     }
 
@@ -61,18 +74,19 @@ public class Register extends BaseTest {
     public void TC_REGISTER_004_verifyRegistrationWithInvalidEmailFormat() {
         System.out.println("Navigating to Registration Page...");
         registerPage.navigateToRegisterPage();
+
         registerPage.selectGender("Male");
         registerPage.enterFirstName("danyal");
         registerPage.enterLastName("tester");
-        registerPage.enterEmail("danyaltester@"); // Invalid email format
+        registerPage.enterEmail("danyaltester@"); // invalid
         registerPage.enterPassword("tester12345");
         registerPage.enterConfirmPassword("tester12345");
+
         registerPage.clickRegisterButton();
-        // Get the error message shown for invalid email
+
         String emailFormatError = registerPage.getEmailError();
-        // Log the actual error message to console
-        System.out.println("error message: " + emailFormatError);
-        // Assertion to check if the error message is correct
+        System.out.println("Error message: " + emailFormatError);
+
         Assert.assertTrue(emailFormatError.contains("Wrong email"),
                 "Expected error message for invalid email format not displayed!");
     }
@@ -81,18 +95,19 @@ public class Register extends BaseTest {
     public void TC_REGISTER_005_verifyRegistrationWithExistingEmail() {
         System.out.println("Navigating to Registration Page...");
         registerPage.navigateToRegisterPage();
+
         registerPage.selectGender("Male");
         registerPage.enterFirstName("danyal");
         registerPage.enterLastName("tester");
-        registerPage.enterEmail("danyaltester@gmail.com"); // Already registered email
+        registerPage.enterEmail("danyaltester@gmail.com"); // already used
         registerPage.enterPassword("tester12345");
         registerPage.enterConfirmPassword("tester12345");
+
         registerPage.clickRegisterButton();
-        // Get the error message for already existing email
+
         String existingEmailError = registerPage.getExistingEmailError();
-        // Log the message in console
-        System.out.println(" error message: " + existingEmailError);
-        // Assert the expected error is displayed
+        System.out.println("Error message: " + existingEmailError);
+
         Assert.assertTrue(existingEmailError.contains("The specified email already exists"),
                 "Expected error message for existing email not displayed!");
     }

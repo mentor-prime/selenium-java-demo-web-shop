@@ -1,28 +1,30 @@
 package Pages;
 
 import Locators.WishlistLocators;
-import Drivers.DriverManager;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.testng.Assert;
-
 import java.util.List;
 
 public class WishlistPage {
 
-    WebDriver driver = DriverManager.getDriver();
+    private final WebDriver driver;
+
+    public WishlistPage(WebDriver driver) {
+        this.driver = driver;
+    }
 
     public void openWishlist() {
-        DriverManager.getDriver().findElement(WishlistLocators.wishlistLink).click();
+        driver.findElement(WishlistLocators.wishlistLink).click();
     }
 
     public int getWishlistItemsCount() {
-        List<WebElement> items = DriverManager.getDriver().findElements(WishlistLocators.wishlistItems);
+        List<WebElement> items = driver.findElements(WishlistLocators.wishlistItems);
         return items.size();
     }
 
     public int getWishlistBadgeCount() {
-        String text = DriverManager.getDriver().findElement(WishlistLocators.wishlistCountBadge).getText(); // e.g., "(2)"
+        String text = driver.findElement(WishlistLocators.wishlistCountBadge).getText(); // e.g., "(2)"
         return Integer.parseInt(text.replaceAll("[^0-9]", ""));
     }
 
@@ -44,7 +46,7 @@ public class WishlistPage {
     }
 
     public void removeItemWishlist() {
-        driver.findElement(WishlistLocators.remove_checkbox).click(); // .check() equivalent
+        driver.findElement(WishlistLocators.remove_checkbox).click();
         driver.findElement(WishlistLocators.updateWishlist_button).click();
         System.out.println("Item removed from Wishlist.");
     }

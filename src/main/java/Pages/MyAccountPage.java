@@ -1,15 +1,17 @@
 package Pages;
 
-import Drivers.DriverManager;
-import org.openqa.selenium.WebDriver;
 import Locators.MyAccountLocators;
+import org.openqa.selenium.WebDriver;
 
 public class MyAccountPage {
 
-    WebDriver driver = DriverManager.getDriver();
+    private final WebDriver driver;
 
-    public void clickOnUserAccount()
-    {
+    public MyAccountPage(WebDriver driver) {
+        this.driver = driver;
+    }
+
+    public void clickOnUserAccount() {
         driver.findElement(MyAccountLocators.userAccountLink).click();
     }
 
@@ -19,7 +21,6 @@ public class MyAccountPage {
 
     public String getAccountHeadingText() {
         return driver.findElement(MyAccountLocators.accountHeadings).getText();
-
     }
 
     public String getNoOrdersMessage() {
@@ -58,5 +59,4 @@ public class MyAccountPage {
     public void clickPDFInvoiceButton() {
         driver.findElement(MyAccountLocators.pdfInvoiceButton).click();
     }
-
 }

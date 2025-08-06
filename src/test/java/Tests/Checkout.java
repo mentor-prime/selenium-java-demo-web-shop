@@ -11,12 +11,15 @@ import org.testng.annotations.Test;
 public class Checkout extends BaseTest {
 
 
-    DashboardPage dashboard = new DashboardPage();
-    CheckoutPage checkout = new CheckoutPage();
-    SearchPage searchPage = new SearchPage();
+    DashboardPage dashboard;
+    CheckoutPage checkout;
+    SearchPage searchPage;
 
     @BeforeMethod
     public void LoginDetails() {
+        dashboard = new DashboardPage(getDriver());
+        checkout = new CheckoutPage(getDriver());
+        searchPage = new SearchPage(getDriver());
         dashboard.navigateToLoginPage();
         dashboard.enterEmail("test15@t.com");
         dashboard.enterPassword("qwerty@123456");
