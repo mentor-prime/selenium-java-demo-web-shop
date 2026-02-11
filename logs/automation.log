@@ -4307,3 +4307,24 @@
 2025-08-06 23:30:28.359 [main] INFO  Utils.CommonActions - Clicked on element located by: By.className: ico-logout
 2025-08-06 23:30:38.112 [main] INFO  Utils.CommonActions - Clicked on element located by: By.className: ico-cart
 2025-08-06 23:30:38.158 [main] INFO  Utils.CommonActions - Retrieved text '(0)' from element located by: By.className: cart-qty
+2026-02-11 08:57:11.992 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  /home/parallels/projects/selenium-java-demo-web-shop/testng.xml
+
+2026-02-11 08:59:14.814 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  /home/parallels/projects/selenium-java-demo-web-shop/testng.xml
+
+2026-02-11 09:00:23.804 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  /home/parallels/projects/selenium-java-demo-web-shop/testng.xml
+
+2026-02-11 09:01:18.509 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  /home/parallels/projects/selenium-java-demo-web-shop/testng.xml
+
+2026-02-11 10:04:14.997 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  /home/parallels/.cache/JetBrains/IntelliJIdea2025.3/temp-testng-customsuite.xml
+
+2026-02-11 10:08:04.252 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  /home/parallels/.cache/JetBrains/IntelliJIdea2025.3/temp-testng-customsuite.xml
+
+2026-02-11 10:20:38.982 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  /home/parallels/.cache/JetBrains/IntelliJIdea2025.3/temp-testng-customsuite.xml
+

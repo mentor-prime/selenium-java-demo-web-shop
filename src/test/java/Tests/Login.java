@@ -33,6 +33,31 @@ public class Login extends BaseTest {
                 "User is not on the expected site after login! Actual URL: " + actualUrl);
     }
 
+
+    @Test(description = "Verify user can perform login to application with valid credentials")
+    public void verifyUserCanLogin() {
+
+        // access application
+        dashboard.navigateToLoginPage();
+        loginPage.verifyEmailFieldIsDisplayed();
+        loginPage.verifyPasswordFieldIsDisplayed();
+        loginPage.verifyLoginButtonIsDisplayed();
+
+
+        // access login page
+
+
+        // verify login form displayed
+
+        // enter credentials
+
+        // click login button
+
+        // verify user logged in
+
+
+    }
+
     @Test(description = "TC_LOGIN_002 - Verify that login fails with an incorrect email.")
     public void TC_LOGIN_002_verifyLoginFailsWithInvalidEmail() {
         System.out.println("Starting test: TC_LOGIN_002 - Invalid Email");
